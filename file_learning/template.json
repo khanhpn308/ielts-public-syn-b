@@ -1,0 +1,8 @@
+{
+  "default_band_target": 7.5,
+  "default_maintenance_authorized": true,
+  "default_timezone": "UTC",
+  "mode": "public_fork",
+  "template_repository": "khanhpn308/ielts-public-template-synthetic",
+  "template_repository_id": 1486075027
+}
